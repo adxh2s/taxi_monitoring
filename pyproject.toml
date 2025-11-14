@@ -1,0 +1,24 @@
+[project]
+name = "taxi-monitoring"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "evidently",
+    "joblib",
+    "jupyter",
+    "matplotlib",
+    "numpy",
+    "pandas",
+    "prefect",
+    "psycopg",
+    "psycopg-binary",
+    "pyarrow",
+    "requests",
+    "scikit-learn",
+    "tqdm"
+]
+[build-system]
+requires = ["setuptools"] # Ou d'autres outils de build si vous en utilisez
+build-backend = "setuptools.build_meta"
